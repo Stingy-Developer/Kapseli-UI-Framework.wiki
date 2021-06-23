@@ -15,3 +15,17 @@
   * Dropdown
   * Navs
   * Spinner
+  * Form Inputs
+
+## Managers
+* Modal Manager
+* Event Manager
+* Storage Manager
+* Command Manager
+* Data Manager
+* Panel Manager
+* Route Manager
+* Form Manager
+* App Manager
+* View Manager
+* Plugin Manager
