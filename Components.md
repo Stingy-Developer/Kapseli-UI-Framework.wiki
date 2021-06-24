@@ -21,7 +21,7 @@ Collapse(config)
 ## Chart
 
 ```js
-Collapse(type,data)
+Chart(type,data)
 ```
 
 * css
