@@ -1,0 +1,9 @@
+## Functions
+* add
+* get
+* has
+* getAll
+* run
+* stop
+* isActive
+* getActive
