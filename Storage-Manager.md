@@ -1,0 +1,9 @@
+## Functions
+* getConfig
+* add
+* get
+* getStorages
+* getCurrent
+* setCurrent
+* store
+* load
