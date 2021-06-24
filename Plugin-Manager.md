@@ -1,0 +1,4 @@
+## Functions
+* add
+* remove
+* getAll
