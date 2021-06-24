@@ -16,6 +16,7 @@
   * Navs
   * Spinner
   * Form Inputs
+  * Canvas 
 
 ## Managers
 * Modal Manager
