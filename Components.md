@@ -85,6 +85,62 @@ ButtonGroup(config)
 * css
 * addButton(button)
 
+## Card
+
+```js
+Card(config)
+```
+
+* css
+* header
+* title
+* image
+* subtitle
+* content
+
+## Dropdown
+
+```js
+Dropdown(label,items)
+```
+
+* css
+* label
+* addItem(label,link_or_command_or_cb)
+
+## Navs
+
+```js
+Nav(items)
+```
+
+* css
+* addItem(label,link_or_command_or_cb)
+
+## Spinner
+
+It is showned on `fetch-mode` ON sections automatically.
+
+## Form Inputs
+
+```js
+FormInput(type)
+```
+
+Doesn't have a public API.
+
+## Canvas
+
+This component required PIXI.JS. You can use this component with PIXI API.
+
+* connect2PIXI
+
+ 
+
+
+
+
+
 
 
 
