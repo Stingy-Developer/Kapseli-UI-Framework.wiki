@@ -30,3 +30,4 @@
 * App Manager
 * View Manager
 * Plugin Manager
+* I18n
