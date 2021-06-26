@@ -1,3 +1,13 @@
+## Events
+* `run`
+* `stop`
+* `run:{commandName}:before`
+* `run:{commandName}:after`
+* `stop:{commandName}:before`
+* `stop:{commandName}:after`
+* `abort`
+* `abort:{commandName}`
+
 ## Functions
 * add
 * get
