@@ -1,3 +1,7 @@
+## Events
+* `modal:open`
+* `model:close`
+
 ## Functions
 * add
 * remove
