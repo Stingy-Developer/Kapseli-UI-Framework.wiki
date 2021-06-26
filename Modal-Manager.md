@@ -1,6 +1,8 @@
 ## Events
 * `modal:open`
 * `model:close`
+* `modal:open:{modalID}`
+* `model:close:{modalID}`
 
 ## Functions
 * add
