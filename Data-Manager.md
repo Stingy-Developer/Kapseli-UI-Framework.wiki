@@ -1,3 +1,11 @@
+## Events
+* `data:get` => get()
+* `data:set` => set()
+* `data:update` => update()
+* `data:delete` => delete()
+* `data:dump` => dump()
+* `data:load` => load()
+
 ## Functions
 * get
 * set
