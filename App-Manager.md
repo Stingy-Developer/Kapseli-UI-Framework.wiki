@@ -1,14 +1,20 @@
+## Events
+* `app:init` => init()
+* `app:render` => render()
+* `app:refresh` => refresh()
+* `app:locale` => setLocale()
+
 ## Functions
 
 * init(config)
-* store
-* load
-* render
-* refresh
-* on
-* once
-* off
-* setLocale
+* store()
+* load()
+* render()
+* refresh()
+* on(event,cb)
+* once(event,cb)
+* off(event,cb)
+* setLocale(locale_key)
 
 ## Modules
 * commandManager
