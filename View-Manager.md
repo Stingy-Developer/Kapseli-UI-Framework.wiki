@@ -1,9 +1,10 @@
 ## Functions
 
-* createElement
+* el
 * update
 * diff
 * render
-* view_for
-* view_if
-* view_event
+* v_for
+* v_if
+* v_event
+* v_html
