@@ -1,3 +1,7 @@
+## Events
+* `panel:{panelID}:show` => Fires when panel show()
+* `panel:{panelID}:hide` => Fires when panel hide()
+
 ## Functions
 
 * show
