@@ -1,6 +1,10 @@
 ## Events
 * `panel:{panelID}:show` => Fires when panel show()
 * `panel:{panelID}:hide` => Fires when panel hide()
+* `panel:{panelID}:show:before` => Fires before panel show()
+* `panel:{panelID}:hide:before` => Fires before panel hide()
+* `panel:{panelID}:show:after` => Fires after panel show()
+* `panel:{panelID}:hide:after` => Fires after panel hide()
 
 ## Functions
 
