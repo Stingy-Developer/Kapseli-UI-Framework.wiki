@@ -17,6 +17,7 @@
   * Spinner
   * Form Inputs
   * Canvas 
+  * Table
 
 ## Managers
 * Modal Manager
