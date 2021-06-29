@@ -15,8 +15,8 @@ Collapse(config)
 ```
 
 * css
-* addSection(title,contentView)
-* removeSection(title)
+* title
+* addItem(label,link_or_command_or_cb)
 
 ## Chart
 
