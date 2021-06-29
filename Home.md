@@ -32,3 +32,5 @@
 * View Manager
 * Plugin Manager
 * I18n
+
+Storage -> Route -> Plugin -> View -> Components -> Form -> Panel -> Modal -> App
