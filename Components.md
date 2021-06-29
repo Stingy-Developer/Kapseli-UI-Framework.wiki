@@ -124,16 +124,34 @@ It is showned on `fetch-mode` ON sections automatically.
 ## Form Inputs
 
 ```js
-FormInput(type)
+FormInput(type,opts)
 ```
 
-Doesn't have a public API.
+### Form Input Types
+* Text
+* Number
+* Email
+* Password
+* Textarea
+* File
+* Color
+* Datalist
+* Select
+* Checkbox
+* Radio
+* Range
+
+### Options
+* disable
+* readonly
+* css
+
 
 ## Canvas
 
-This component required PIXI.JS. You can use this component with PIXI API.
+This component required a rendering engine. You can use this component with PIXI API.
 
-* connect2PIXI
+* connect2Renderer
 
  
 
