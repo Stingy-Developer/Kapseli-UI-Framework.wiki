@@ -8,15 +8,16 @@
 
 ## Functions
 
-* show
-* hide
-* isFloatPanel
-* isShow 
-* render
-* addView
-* add
-* get 
+* show(panelID)
+* hide(panelID)
+* isFloatPanel(panelID)
+* isShow(panelID)
+* render(panelID)
+* setView(panelID,view)
+* add(panelID,view,config)
+* get(panelID)
 * getAll
+* setConfig(panelID,config)
 
 ## Panels
 
@@ -29,5 +30,10 @@ ID|Name|Type
 `nav`|Navbar|Static
 `status`|Status Panel| Static
 `bot-pan`|Bottom Panel| Float
----  
 
+## Panel Configs
+
+
+Config|Default|Purpose
+---|---|---
+scrollable|true|Puts `overflow-y:scroll`
