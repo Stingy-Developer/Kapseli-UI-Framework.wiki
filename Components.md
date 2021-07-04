@@ -153,13 +153,14 @@ This component required a rendering engine. You can use this component with PIXI
 
 * connect2Renderer
 
- 
+## Tabs
 
+```js
+Tabs(items)
+```
 
-
-
-
-
+* css
+* addItem(label,view)
 
 
 
