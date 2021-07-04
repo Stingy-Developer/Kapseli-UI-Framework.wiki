@@ -18,6 +18,7 @@
   * Form Inputs
   * Canvas 
   * Table
+  * Tabs
 
 ## Managers
 * Modal Manager
